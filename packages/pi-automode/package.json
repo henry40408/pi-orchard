@@ -34,6 +34,6 @@
     }
   },
   "dependencies": {
-    "unbash": "6.0.4"
+    "unbash": "6.0.5"
   }
 }
